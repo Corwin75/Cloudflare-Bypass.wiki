@@ -279,10 +279,14 @@ Mise en forme :
 )
 ```
 Le premier bloc interne est : `(!+[]+!![]+[])`
-Sachant que `[]` est comme une chaine vide, si on l’additionne avec `0` c'est comme si nous avions `0` donc `+[] = 0`
-Si on inverse `0` c'est égale à `1` donc `!+[] = 1`
-Si on prend une chaine vide et qu'on l'inverse c'est égale toujours à `0` donc `![] = 0`
-Mais si on inverse l'inverse d'une chaine vide on obtiens `1` donc `!![] = 1`
+
+Sachant que `[]` est comme une chaine vide, si on l’additionne avec `0` c'est comme si nous avions `0` donc `+[] = 0` 
+
+Si on inverse `0` c'est égale à `1` donc `!+[] = 1` 
+
+Si on prend une chaine vide et qu'on l'inverse c'est égale toujours à `0` donc `![] = 0` 
+
+Mais si on inverse l'inverse d'une chaine vide on obtiens `1` donc `!![] = 1` 
 
 Pour résumé :
 > !+[] = 1
@@ -296,7 +300,10 @@ Nous avons juste à additionner tout cela pour avoir le premier bloc : `(!+[]+!!
 Le second bloc reste sur la même logique donc `(!+[]+!![]+!![]+!![]) = 4`
 
 Le `+` qui sépare les deux blocs est un `+` de concaténation car dans le premier bloc le fait d'addition un chiffre à une chaine vide transforme ce chiffre en chaine de caractère.
+
 Donc `(!+[]+!![]+[]) + (!+[]+!![]+!![]+!![]) = "24"`
+
+
 Le `+(...)` qui entoure ces deux bloques permet de convertir la chaine de caractère en decimale donc `+((!+[]+!![]+[]) + (!+[]+!![]+!![]+!![])) = 24`
 
 `uALIsmG.mPms` est donc égale = `24` sur la 1ere ligne !
